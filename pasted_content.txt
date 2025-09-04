@@ -1,0 +1,161 @@
+📌 Landing Page – ProntuFisio
+Dobra 1 – Hero (Topo da Página)
+
+🎯 Impactar com clareza da solução.
+
+Texto:
+
+Headline:
+👉 "Prontuários e Evoluções em Dia, Sem Burocracia"
+
+Subheadline:
+👉 "Com o ProntuFisio, sua clínica ganha organização, padronização e mais tempo para o que importa: cuidar dos pacientes."
+
+CTA:
+👉 Botão: Teste grátis por 14 dias
+
+Cores sugeridas:
+
+Fundo branco ou azul-claro (#F4F9FF)
+
+Botão verde-água (#2ECC71) com texto branco
+
+Prompt de imagem (IA):
+
+“Clínica de fisioterapia moderna, ambiente iluminado, fisioterapeuta sorridente atendendo paciente em maca, tablet ou laptop aberto mostrando agenda organizada, estilo realista, cores claras”
+
+Dobra 2 – O Problema
+
+🎯 Fazer o visitante se identificar.
+
+Texto (em bullets):
+
+“Horas perdidas preenchendo evoluções para o CREFITO.”
+
+“Prontuários desatualizados e risco de multas.”
+
+“Pacientes só querem ser atendidos por você, e não pela equipe.”
+
+“Convênios ocupam a agenda e rendem pouco.”
+
+👉 Fechar com frase:
+"Você não precisa mais viver essa sobrecarga. O ProntuFisio resolve isso para você."
+
+Cores sugeridas:
+
+Fundo cinza-claro (#FAFAFA)
+
+Ícones em azul (#2196F3)
+
+Prompt de imagem:
+
+“Fisioterapeuta cansado em frente a pilhas de papéis e computador cheio de planilhas, pacientes esperando, expressão de sobrecarga, estilo realista”
+
+Dobra 3 – A Solução (Como o ProntuFisio Funciona)
+
+🎯 Mostrar como simplifica a vida.
+
+3 Cards:
+
+Evoluções Automáticas
+
+Evoluções geradas a partir do prontuário do paciente, sempre em dia.
+
+Agendamento Inteligente
+
+Organize atendimentos individuais ou em grupo no mesmo horário.
+
+Gestão Financeira Clara
+
+Veja quais horários e pacientes trazem mais faturamento.
+
+Cores sugeridas:
+
+Fundo branco
+
+Cards em verde-claro (#E8F8F2)
+
+Prompt de imagem:
+
+“Interface clean de software médico em laptop, agenda colorida e organizada, gráficos simples de faturamento, estilo flat design, UI moderna”
+
+Dobra 4 – Diferenciais do ProntuFisio
+
+🎯 Mostrar porque não é só mais um sistema.
+
+Lista de diferenciais (com ícones):
+
+Evoluções automáticas prontas para o CREFITO.
+
+Agendamento coletivo exclusivo para convênios.
+
+Relatórios de rentabilidade por horário.
+
+Lembretes automáticos para pacientes e guias de convênio.
+
+👉 Call to action abaixo:
+"Gestão leve e organizada para clínicas de fisioterapia."
+
+Cores sugeridas:
+
+Fundo azul-claro (#F0F8FF)
+
+Ícones em verde-água
+
+Prompt de imagem:
+
+“Infográfico moderno comparando clínica desorganizada x clínica organizada, gráficos simples, estilo minimalista, cores verdes e azuis”
+
+Dobra 5 – Depoimentos (Prova Social)
+
+🎯 Construir confiança.
+
+Exemplo de depoimentos fictícios:
+
+"Consigo entregar todas as evoluções no prazo sem perder tempo digitando." – Dr. Felipe, fisioterapeuta.
+
+"O agendamento coletivo salvou minha clínica de convênios." – Dra. Ana, fisioterapeuta.
+
+Cores sugeridas:
+
+Fundo branco
+
+Cartões cinza-claro (#F8F8F8) com detalhes verdes
+
+Prompt de imagem:
+
+“Foto realista de fisioterapeuta sorridente em clínica moderna com paciente feliz, ambiente limpo e profissional”
+
+Dobra 6 – Call to Action Final
+
+🎯 Converter.
+
+Texto:
+
+Headline:
+👉 "Sua clínica organizada e sem burocracia começa agora."
+
+Subheadline:
+👉 "Teste grátis por 14 dias o ProntuFisio e sinta a diferença."
+
+Botão: Quero testar agora
+
+Cores sugeridas:
+
+Fundo verde-água (#2ECC71)
+
+Texto e botões brancos
+
+Prompt de imagem:
+
+“Clínica de fisioterapia moderna vista de cima, organizada, pacientes em atendimento, ambiente acolhedor, iluminação positiva, estilo realista”
+
+🎨 Paleta Final – ProntuFisio
+
+Verde-água (#2ECC71) → ação, saúde, destaque
+
+Azul-claro (#2196F3) → confiança, tecnologia
+
+Cinza-claro (#FAFAFA) → fundo neutro
+
+Branco (#FFFFFF) → limpeza e clareza
